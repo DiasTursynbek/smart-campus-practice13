@@ -1,0 +1,9 @@
+{"where":"code-based app (npm run dev, http://localhost:5198), clean browser, inputs typed and button clicked through the page","results":[
+{"test":"T1 valid free interval","input":"current 09:00, start 12:00, duration 60, blocked false","observed":"Available | Reason code: AVAILABLE | Available: the room is free for the requested time."},
+{"test":"T2 overlap","input":"current 09:00, start 10:30, duration 60, blocked false","observed":"Unavailable | Reason code: OVERLAP | Unavailable: this time overlaps an existing booking."},
+{"test":"T3 blocked room","input":"current 09:00, start 12:00, duration 60, blocked true","observed":"Unavailable | Reason code: ROOM_BLOCKED | Unavailable: the room is blocked for maintenance."},
+{"test":"T4 duration 0","input":"current 09:00, start 12:00, duration 0, blocked false","observed":"Invalid input | Reason code: INVALID_DURATION | Enter a whole number of minutes greater than 0 and at most 120."},
+{"test":"T5 duration 121","input":"current 09:00, start 12:00, duration 121, blocked false","observed":"Invalid input | Reason code: INVALID_DURATION | Enter a whole number of minutes greater than 0 and at most 120."},
+{"test":"T6 past start","input":"current 09:00, start 08:30, duration 30, blocked false","observed":"Invalid input | Reason code: PAST_START | The start time must be later than the current time."},
+{"test":"T7 adjacent interval","input":"current 09:00, start 11:00, duration 60, blocked false","observed":"Available | Reason code: AVAILABLE | Available: the room is free for the requested time."},
+{"test":"T8 bookings unchanged","input":"after T1-T7","observed":"before: Lab Session A 10:00-11:00, Lab Session B 14:00-15:00; after: Lab Session A 10:00-11:00, Lab Session B 14:00-15:00"}]}

@@ -1,0 +1,9 @@
+{"where":"published public Appsmith app https://app.appsmith.com/app/smart-campus-low-code-p13/page1-6b0812e5a11da8c85e01ac9f, opened in a clean browser without login, inputs typed and buttons clicked through the page","results":[
+{"test":"T1 valid free interval","input":"current 09:00, start 12:00, duration 60, blocked false","observed":"AVAILABLE — reason code: AVAILABLE — Available: the room is free for the requested time."},
+{"test":"T2 overlap","input":"current 09:00, start 10:30, duration 60, blocked false","observed":"UNAVAILABLE — reason code: OVERLAP — Unavailable: this time overlaps an existing booking."},
+{"test":"T3 blocked room","input":"current 09:00, start 12:00, duration 60, blocked true","observed":"UNAVAILABLE — reason code: ROOM_BLOCKED — Unavailable: the room is blocked for maintenance."},
+{"test":"T4 duration 0","input":"current 09:00, start 12:00, duration 0, blocked false","observed":"Invalid input — reason code: INVALID_DURATION — Enter a whole number of minutes greater than 0 and at most 120."},
+{"test":"T5 duration 121","input":"current 09:00, start 12:00, duration 121, blocked false","observed":"Invalid input — reason code: INVALID_DURATION — Enter a whole number of minutes greater than 0 and at most 120."},
+{"test":"T6 past start","input":"current 09:00, start 08:30, duration 30, blocked false","observed":"Invalid input — reason code: PAST_START — The start time must be later than the current time."},
+{"test":"T7 adjacent interval","input":"current 09:00, start 11:00, duration 60, blocked false","observed":"AVAILABLE — reason code: AVAILABLE — Available: the room is free for the requested time."},
+{"test":"T8 bookings unchanged","input":"after T1-T7","observed":"before: b3 10:00-11:00, b4 14:00-15:00; after: b3 10:00-11:00, b4 14:00-15:00"}]}

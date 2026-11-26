@@ -1,0 +1,14 @@
+# Safe manual runtime checks (DAST perspective) — only my own apps; no third-party scanning
+# window.alert was replaced by a counter before the checks; payloads typed into the inputs, then "Check availability"
+
+## Code-based (localhost:5198)
+start    <img src=x onerror=alert(1)>      -> browser time input rejects it (value ""), INVALID_TIME, no <img src=x> in DOM
+duration 60<script>alert(1)</script>       -> number input rejects it (value ""), INVALID_DURATION
+start    12:00' OR '1'='1                  -> value "", INVALID_TIME (no database, nothing to inject into)
+alert() calls: 0; React renders text only (no dangerouslySetInnerHTML in src/)
+
+## Low-code (public Appsmith app, anonymous browser)
+start    <img src=x onerror=alert(1)>      -> value kept as typed text, INVALID_TIME, no <img src=x> in DOM
+duration 60<script>alert(1)</script>       -> value KEPT as typed (Appsmith NUMBER input did not block it); JS validation -> INVALID_DURATION
+start    12:00' OR '1'='1                  -> value kept, INVALID_TIME (no datasource / no query to inject into)
+alert() calls: 0; the result text never echoes user input

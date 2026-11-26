@@ -1,0 +1,76 @@
+# Code-based solution checks — commit 4388f8b (tag code-based)
+
+$ npx vitest run
+
+ RUN  v2.1.9 <repo>
+
+ ✓ src/p13/contract.test.ts (20 tests) 4ms
+ ✓ src/availability.test.ts (27 tests) 4ms
+ ✓ src/explain/explain.test.ts (39 tests) 90ms
+
+ Test Files  3 passed (3)
+      Tests  86 passed (86)
+   Start at  16:20:08
+   Duration  619ms (transform 129ms, setup 0ms, collect 191ms, tests 98ms, environment 0ms, prepare 182ms)
+exit code: 0
+
+$ npm run typecheck
+
+> vite-react-typescript-starter@0.0.0 typecheck
+> tsc --noEmit -p tsconfig.app.json
+exit code: 0
+
+$ npm run lint
+
+> vite-react-typescript-starter@0.0.0 lint
+> eslint .
+exit code: 0
+
+$ npm run build
+
+> vite-react-typescript-starter@0.0.0 build
+> vite build
+
+vite v5.4.8 building for production...
+transforming...
+Browserslist: caniuse-lite is outdated. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+✓ 35 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.71 kB │ gzip:  0.39 kB
+dist/assets/index-Cw6QV6Cb.css   14.85 kB │ gzip:  3.59 kB
+dist/assets/index-CrJG8yz1.js   150.28 kB │ gzip: 48.64 kB
+✓ built in 539ms
+exit code: 0
+
+$ npm audit --omit=dev
+found 0 vulnerabilities
+exit code: 0
+
+$ npx vitest run src/p13 --reporter=verbose
+ ✓ src/p13/contract.test.ts > P13 contract (Boreal Lab) > uses only the two Boreal Lab bookings
+ ✓ src/p13/contract.test.ts > P13 contract (Boreal Lab) > T1: 12:00/60 is available
+ ✓ src/p13/contract.test.ts > P13 contract (Boreal Lab) > T2: 10:30/60 overlaps
+ ✓ src/p13/contract.test.ts > P13 contract (Boreal Lab) > T3: blocked room
+ ✓ src/p13/contract.test.ts > P13 contract (Boreal Lab) > T4: duration 0 is invalid
+ ✓ src/p13/contract.test.ts > P13 contract (Boreal Lab) > T5: duration 121 is invalid
+ ✓ src/p13/contract.test.ts > P13 contract (Boreal Lab) > T6: past start
+ ✓ src/p13/contract.test.ts > P13 contract (Boreal Lab) > T7: adjacent to Lab Session A is available
+ ✓ src/p13/contract.test.ts > P13 contract (Boreal Lab) > T8: bookings are not mutated
+ ✓ src/p13/contract.test.ts > P13 contract (Boreal Lab) > accepts exactly 120 minutes
+ ✓ src/p13/contract.test.ts > P13 validation > defaults currentTime to 09:00 and roomBlocked to false
+ ✓ src/p13/contract.test.ts > P13 validation > rejects empty, non-integer and negative durations
+ ✓ src/p13/contract.test.ts > P13 validation > accepts a numeric string duration
+ ✓ src/p13/contract.test.ts > P13 validation > rejects missing or malformed start time
+ ✓ src/p13/contract.test.ts > P13 validation > rejects a request ending after 24:00
+ ✓ src/p13/contract.test.ts > P13 validation > allows a request ending exactly at 24:00
+ ✓ src/p13/contract.test.ts > P13 validation > start equal to current time is a past start
+ ✓ src/p13/contract.test.ts > P13 validation > validation takes precedence over blocked room
+ ✓ src/p13/contract.test.ts > P13 validation > touching the end of Lab Session B is not an overlap
+ ✓ src/p13/contract.test.ts > P13 validation > every code has a message
+      Tests  20 passed (20)
+
+$ git diff baseline code-based --stat -- src/availability.ts src/availability.test.ts src/sampleData.ts src/timeUtils.ts   # booking rules untouched
+(empty = unchanged)

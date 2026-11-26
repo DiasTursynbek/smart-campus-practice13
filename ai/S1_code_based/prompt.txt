@@ -1,0 +1,23 @@
+Read the root AGENTS.md first and follow it (this session does not load it automatically, so I am telling you explicitly). The human owner approves this task as the feature for this practice.
+
+Act as a software engineer. Implement the Smart Campus availability checker for the shared contract below as a code-based solution. Reuse the existing rule engine (src/availability.ts checkAvailability, src/timeUtils.ts) WITHOUT changing any existing rule, file or test — booking rules must not be modified to favour one approach. Separate validation, availability calculation and UI display. Make the interface usable on desktop and narrow (375 px) screens.
+
+Shared contract (identical for the code-based and the low-code solution):
+- User story: As a student, I want to choose a future start time and a duration for one campus room so that I can see whether it is available and why.
+- One fictional room: "Boreal Lab" (room id "r2") with its existing fixed bookings from src/sampleData.ts: Lab Session A 10:00-11:00 and Lab Session B 14:00-15:00.
+- Inputs: currentTime (HH:MM, default "09:00", so tests are deterministic), startTime (HH:MM), durationMinutes (integer), roomBlocked (boolean, default false), bookings (the fixed list above).
+- Outputs: available (boolean), reasonCode (string), message (string shown to the user), kind ("validation" | "decision").
+- AC1: start time must be in the future (startTime > currentTime) -> otherwise validation error PAST_START.
+- AC2: duration must be greater than zero and at most 120 minutes -> otherwise validation error INVALID_DURATION (also for empty or non-integer input). Missing/invalid start time -> validation error INVALID_TIME. A request that would end after 24:00 -> validation error INVALID_RANGE.
+- AC3: overlapping an existing booking -> Unavailable, OVERLAP (touching endpoints are NOT an overlap).
+- AC4: blocked room -> Unavailable, ROOM_BLOCKED.
+- AC5: display a clear decision without changing existing bookings (never mutate the booking list).
+- AC6: invalid input receives understandable feedback (a plain-English message per code).
+Order: validation first (INVALID_TIME, INVALID_DURATION, INVALID_RANGE, PAST_START), then the existing checkAvailability for ROOM_BLOCKED / OVERLAP / AVAILABLE.
+
+Implementation:
+1. src/p13/contract.ts — types, `validateRequest(input)` and `checkRequest(input)` returning the output above; checkRequest calls the existing checkAvailability with end = start + duration and maps its code. Export the room, its bookings (filtered from SAMPLE_BOOKINGS) and the message texts.
+2. src/p13/contract.test.ts — the eight shared test cases with currentTime 09:00 and the Boreal Lab bookings: T1 12:00/60 -> available AVAILABLE; T2 10:30/60 -> OVERLAP; T3 12:00/60 with roomBlocked -> ROOM_BLOCKED; T4 12:00/0 -> INVALID_DURATION; T5 12:00/121 -> INVALID_DURATION; T6 08:30/30 -> PAST_START; T7 11:00/60 (adjacent to Lab Session A) -> available; T8 run all of T1-T7 and assert the booking list is deep-equal to a copy taken before. Also a test that 120 minutes is accepted.
+3. src/p13/P13App.tsx — one page titled "Smart Campus Room Availability — Boreal Lab": inputs for current time, start time, duration (number, minutes), a "Room blocked (maintenance)" checkbox, a "Check availability" button; a result panel showing Available / Unavailable / Invalid input, the reason code and the message; and the list of existing bookings. Use the existing Tailwind styling; give the inputs labels and the result role="status".
+4. src/main.tsx — render P13App instead of App (keep App.tsx and all its files untouched).
+Do not add dependencies. You cannot run commands; I will run the tests. At the end list every changed or new file and anything I did not ask for.

@@ -1,0 +1,2142 @@
+{
+ "sourceWorkflowList": [],
+ "artifactJsonType": "APPLICATION",
+ "clientSchemaVersion": 2.0,
+ "serverSchemaVersion": 13.0,
+ "exportedApplication": {
+  "name": "Smart Campus Low-code P13",
+  "isPublic": true,
+  "pages": [
+   {
+    "id": "Page1",
+    "isDefault": true
+   }
+  ],
+  "publishedPages": [
+   {
+    "id": "Page1",
+    "isDefault": true
+   }
+  ],
+  "viewMode": false,
+  "appIsExample": false,
+  "unreadCommentThreads": 0.0,
+  "color": "#C7F3F0",
+  "slug": "smart-campus-low-code-p13",
+  "unpublishedCustomJSLibs": [],
+  "publishedCustomJSLibs": [],
+  "evaluationVersion": 2.0,
+  "applicationVersion": 2.0,
+  "collapseInvisibleWidgets": true,
+  "isManualUpdate": false,
+  "deleted": false
+ },
+ "datasourceList": [],
+ "customJSLibList": [],
+ "pageList": [
+  {
+   "unpublishedPage": {
+    "name": "Page1",
+    "slug": "page1",
+    "layouts": [
+     {
+      "viewMode": false,
+      "dsl": {
+       "widgetName": "MainContainer",
+       "backgroundColor": "none",
+       "rightColumn": 4896.0,
+       "snapColumns": 64.0,
+       "detachFromLayout": true,
+       "widgetId": "0",
+       "topRow": 0.0,
+       "bottomRow": 550.0,
+       "containerStyle": "none",
+       "snapRows": 124.0,
+       "parentRowSpace": 1.0,
+       "type": "CANVAS_WIDGET",
+       "canExtend": true,
+       "version": 95.0,
+       "minHeight": 1292.0,
+       "dynamicTriggerPathList": [],
+       "parentColumnSpace": 1.0,
+       "dynamicBindingPathList": [],
+       "leftColumn": 0.0,
+       "children": [
+        {
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 34.0,
+         "widgetName": "CurrentTimeInput",
+         "topRow": 7.0,
+         "bottomRow": 14.0,
+         "parentRowSpace": 10.0,
+         "labelWidth": 5.0,
+         "autoFocus": false,
+         "type": "INPUT_WIDGET_V2",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "resetOnSubmit": true,
+         "leftColumn": 0.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "labelPosition": "Top",
+         "labelStyle": "",
+         "inputType": "TEXT",
+         "isDisabled": false,
+         "key": "zmhvqd4b35",
+         "labelTextSize": "0.875rem",
+         "isRequired": false,
+         "rightColumn": 21.0,
+         "dynamicHeight": "FIXED",
+         "widgetId": "w9rjtuimul",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "showStepArrows": false,
+         "minWidth": 450.0,
+         "isVisible": true,
+         "label": "Current time (HH:MM)",
+         "version": 2.0,
+         "parentId": "0",
+         "labelAlignment": "left",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 6.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 14.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 13.0,
+         "iconAlign": "left",
+         "defaultText": "09:00",
+         "minDynamicHeight": 4.0
+        },
+        {
+         "needsErrorInfo": false,
+         "mobileBottomRow": 31.0,
+         "widgetName": "TitleText",
+         "topRow": 0.0,
+         "bottomRow": 6.0,
+         "parentRowSpace": 10.0,
+         "type": "TEXT_WIDGET",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "overflow": "NONE",
+         "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+         "parentColumnSpace": 9.3125,
+         "leftColumn": 0.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "truncateButtonColor"
+          },
+          {
+           "key": "fontFamily"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "shouldTruncate": false,
+         "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+         "text": "Smart Campus Room Availability — Boreal Lab (low-code: Appsmith)",
+         "key": "6ybigxr7x3",
+         "rightColumn": 64.0,
+         "textAlign": "LEFT",
+         "dynamicHeight": "AUTO_HEIGHT",
+         "widgetId": "ebik2ofxd7",
+         "minWidth": 450.0,
+         "isVisible": true,
+         "fontStyle": "BOLD",
+         "textColor": "#231F20",
+         "version": 1.0,
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 0.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 18.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 5.0,
+         "fontSize": "1.25rem",
+         "minDynamicHeight": 4.0
+        },
+        {
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 34.0,
+         "widgetName": "StartTimeInput",
+         "topRow": 7.0,
+         "bottomRow": 14.0,
+         "parentRowSpace": 10.0,
+         "labelWidth": 5.0,
+         "autoFocus": false,
+         "type": "INPUT_WIDGET_V2",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "resetOnSubmit": true,
+         "leftColumn": 21.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "labelPosition": "Top",
+         "labelStyle": "",
+         "inputType": "TEXT",
+         "isDisabled": false,
+         "key": "zmhvqd4b35",
+         "labelTextSize": "0.875rem",
+         "isRequired": false,
+         "rightColumn": 42.0,
+         "dynamicHeight": "FIXED",
+         "widgetId": "vawo5ld2uz",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "showStepArrows": false,
+         "minWidth": 450.0,
+         "isVisible": true,
+         "label": "Start time (HH:MM)",
+         "version": 2.0,
+         "parentId": "0",
+         "labelAlignment": "left",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 6.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 14.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 13.0,
+         "iconAlign": "left",
+         "defaultText": "12:00",
+         "minDynamicHeight": 4.0
+        },
+        {
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 34.0,
+         "widgetName": "DurationInput",
+         "topRow": 7.0,
+         "bottomRow": 14.0,
+         "parentRowSpace": 10.0,
+         "labelWidth": 5.0,
+         "autoFocus": false,
+         "type": "INPUT_WIDGET_V2",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "resetOnSubmit": true,
+         "leftColumn": 42.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "labelPosition": "Top",
+         "labelStyle": "",
+         "inputType": "NUMBER",
+         "isDisabled": false,
+         "key": "zmhvqd4b35",
+         "labelTextSize": "0.875rem",
+         "isRequired": false,
+         "rightColumn": 64.0,
+         "dynamicHeight": "FIXED",
+         "widgetId": "1oiy18qwr9",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "showStepArrows": false,
+         "minWidth": 450.0,
+         "isVisible": true,
+         "label": "Duration (minutes)",
+         "version": 2.0,
+         "parentId": "0",
+         "labelAlignment": "left",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 6.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 14.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 13.0,
+         "iconAlign": "left",
+         "defaultText": "60",
+         "minDynamicHeight": 4.0
+        },
+        {
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 31.0,
+         "widgetName": "BlockedSwitch",
+         "topRow": 15.0,
+         "bottomRow": 19.0,
+         "parentRowSpace": 10.0,
+         "type": "SWITCH_WIDGET",
+         "alignWidget": "LEFT",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "leftColumn": 0.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          }
+         ],
+         "labelPosition": "Left",
+         "isDisabled": false,
+         "key": "qr5iktziqb",
+         "rightColumn": 32.0,
+         "dynamicHeight": "AUTO_HEIGHT",
+         "widgetId": "xjkg0o8o9s",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "isVisible": true,
+         "label": "Room blocked (maintenance)",
+         "defaultSwitchState": false,
+         "version": 1.0,
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 14.0,
+         "mobileLeftColumn": 22.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 18.0,
+         "minDynamicHeight": 4.0
+        },
+        {
+         "resetFormOnClick": false,
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 31.0,
+         "widgetName": "CheckButton",
+         "onClick": "{{Checker.check()}}",
+         "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+         "topRow": 15.0,
+         "bottomRow": 19.0,
+         "parentRowSpace": 10.0,
+         "type": "BUTTON_WIDGET",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "dynamicTriggerPathList": [
+          {
+           "key": "onClick"
+          }
+         ],
+         "leftColumn": 32.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "buttonColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "text": "Check availability",
+         "isDisabled": false,
+         "key": "20i7pyae8c",
+         "rightColumn": 64.0,
+         "isDefaultClickDisabled": true,
+         "widgetId": "0o86wl8wod",
+         "minWidth": 120.0,
+         "isVisible": true,
+         "recaptchaType": "V3",
+         "version": 1.0,
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "hug",
+         "originalTopRow": 14.0,
+         "disabledWhenInvalid": false,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 18.0,
+         "originalBottomRow": 18.0,
+         "buttonVariant": "PRIMARY",
+         "placement": "CENTER"
+        },
+        {
+         "needsErrorInfo": false,
+         "mobileBottomRow": 31.0,
+         "widgetName": "ResultText",
+         "topRow": 20.0,
+         "bottomRow": 24.0,
+         "parentRowSpace": 10.0,
+         "type": "TEXT_WIDGET",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "overflow": "NONE",
+         "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+         "parentColumnSpace": 9.3125,
+         "leftColumn": 0.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "truncateButtonColor"
+          },
+          {
+           "key": "fontFamily"
+          },
+          {
+           "key": "borderRadius"
+          },
+          {
+           "key": "text"
+          }
+         ],
+         "shouldTruncate": false,
+         "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+         "text": "{{ appsmith.store.result ? (appsmith.store.result.kind === 'validation' ? 'Invalid input' : (appsmith.store.result.available ? 'AVAILABLE' : 'UNAVAILABLE')) + ' — reason code: ' + appsmith.store.result.reasonCode + ' — ' + appsmith.store.result.message : 'Press Check availability to see the decision.' }}",
+         "key": "6ybigxr7x3",
+         "rightColumn": 64.0,
+         "textAlign": "LEFT",
+         "dynamicHeight": "AUTO_HEIGHT",
+         "widgetId": "9fjrx9p6pe",
+         "minWidth": 450.0,
+         "isVisible": true,
+         "fontStyle": "BOLD",
+         "textColor": "#231F20",
+         "version": 1.0,
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 19.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 18.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 27.0,
+         "fontSize": "1rem",
+         "minDynamicHeight": 4.0
+        },
+        {
+         "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+         "borderColor": "#E0DEDE",
+         "isVisibleDownload": true,
+         "topRow": 25.0,
+         "isSortable": true,
+         "type": "TABLE_WIDGET_V2",
+         "inlineEditingSaveOption": "ROW_LEVEL",
+         "animateLoading": true,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          },
+          {
+           "key": "borderRadius"
+          },
+          {
+           "key": "boxShadow"
+          },
+          {
+           "key": "tableData"
+          },
+          {
+           "key": "primaryColumns.id.computedValue"
+          },
+          {
+           "key": "primaryColumns.title.computedValue"
+          },
+          {
+           "key": "primaryColumns.start.computedValue"
+          },
+          {
+           "key": "primaryColumns.end.computedValue"
+          }
+         ],
+         "leftColumn": 0.0,
+         "delimiter": ",",
+         "customIsLoadingValue": "",
+         "defaultSelectedRowIndex": 0.0,
+         "flexVerticalAlignment": "start",
+         "cachedTableData": {},
+         "dynamicHeight": "FIXED",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "isVisibleFilters": false,
+         "isVisible": true,
+         "enableClientSideSearch": true,
+         "version": 2.0,
+         "totalRecordsCount": 0.0,
+         "isLoading": false,
+         "childStylesheet": {
+          "button": {
+           "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "boxShadow": "none"
+          },
+          "menuButton": {
+           "menuColor": "{{appsmith.theme.colors.primaryColor}}",
+           "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "boxShadow": "none"
+          },
+          "iconButton": {
+           "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "boxShadow": "none"
+          },
+          "editActions": {
+           "saveButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "saveBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "discardButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "discardBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}"
+          }
+         },
+         "customIsLoading": false,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "columnUpdatedAt": 1795691655437.0,
+         "originalBottomRow": 48.0,
+         "defaultSelectedRowIndices": [
+          0.0
+         ],
+         "needsErrorInfo": false,
+         "mobileBottomRow": 55.0,
+         "widgetName": "BookingsTable",
+         "defaultPageSize": 0.0,
+         "columnOrder": [
+          "id",
+          "title",
+          "start",
+          "end"
+         ],
+         "dynamicPropertyPathList": [],
+         "bottomRow": 45.0,
+         "columnWidthMap": {},
+         "parentRowSpace": 10.0,
+         "mobileRightColumn": 34.0,
+         "parentColumnSpace": 9.3125,
+         "dynamicTriggerPathList": [],
+         "borderWidth": "1",
+         "primaryColumns": {
+          "id": {
+           "allowCellWrapping": false,
+           "allowHeaderWrapping": false,
+           "allowSameOptionsInNewRow": true,
+           "index": 0.0,
+           "width": 150.0,
+           "originalId": "id",
+           "id": "id",
+           "alias": "id",
+           "horizontalAlignment": "LEFT",
+           "verticalAlignment": "CENTER",
+           "columnType": "text",
+           "textColor": "",
+           "textSize": "0.875rem",
+           "fontStyle": "",
+           "enableFilter": true,
+           "enableSort": true,
+           "isVisible": true,
+           "isDisabled": false,
+           "isCellEditable": false,
+           "isEditable": false,
+           "isCellVisible": true,
+           "isDerived": false,
+           "label": "id",
+           "isSaveVisible": true,
+           "isDiscardVisible": true,
+           "computedValue": "{{(() => { const tableData = BookingsTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"id\"])) : id })()}}",
+           "sticky": "",
+           "validation": {},
+           "currencyCode": "USD",
+           "decimals": 0.0,
+           "thousandSeparator": true,
+           "notation": "standard",
+           "cellBackground": ""
+          },
+          "title": {
+           "allowCellWrapping": false,
+           "allowHeaderWrapping": false,
+           "allowSameOptionsInNewRow": true,
+           "index": 1.0,
+           "width": 150.0,
+           "originalId": "title",
+           "id": "title",
+           "alias": "title",
+           "horizontalAlignment": "LEFT",
+           "verticalAlignment": "CENTER",
+           "columnType": "text",
+           "textColor": "",
+           "textSize": "0.875rem",
+           "fontStyle": "",
+           "enableFilter": true,
+           "enableSort": true,
+           "isVisible": true,
+           "isDisabled": false,
+           "isCellEditable": false,
+           "isEditable": false,
+           "isCellVisible": true,
+           "isDerived": false,
+           "label": "title",
+           "isSaveVisible": true,
+           "isDiscardVisible": true,
+           "computedValue": "{{(() => { const tableData = BookingsTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"title\"])) : title })()}}",
+           "sticky": "",
+           "validation": {},
+           "currencyCode": "USD",
+           "decimals": 0.0,
+           "thousandSeparator": true,
+           "notation": "standard",
+           "cellBackground": ""
+          },
+          "start": {
+           "allowCellWrapping": false,
+           "allowHeaderWrapping": false,
+           "allowSameOptionsInNewRow": true,
+           "index": 2.0,
+           "width": 150.0,
+           "originalId": "start",
+           "id": "start",
+           "alias": "start",
+           "horizontalAlignment": "LEFT",
+           "verticalAlignment": "CENTER",
+           "columnType": "text",
+           "textColor": "",
+           "textSize": "0.875rem",
+           "fontStyle": "",
+           "enableFilter": true,
+           "enableSort": true,
+           "isVisible": true,
+           "isDisabled": false,
+           "isCellEditable": false,
+           "isEditable": false,
+           "isCellVisible": true,
+           "isDerived": false,
+           "label": "start",
+           "isSaveVisible": true,
+           "isDiscardVisible": true,
+           "computedValue": "{{(() => { const tableData = BookingsTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"start\"])) : start })()}}",
+           "sticky": "",
+           "validation": {},
+           "currencyCode": "USD",
+           "decimals": 0.0,
+           "thousandSeparator": true,
+           "notation": "standard",
+           "cellBackground": ""
+          },
+          "end": {
+           "allowCellWrapping": false,
+           "allowHeaderWrapping": false,
+           "allowSameOptionsInNewRow": true,
+           "index": 3.0,
+           "width": 150.0,
+           "originalId": "end",
+           "id": "end",
+           "alias": "end",
+           "horizontalAlignment": "LEFT",
+           "verticalAlignment": "CENTER",
+           "columnType": "text",
+           "textColor": "",
+           "textSize": "0.875rem",
+           "fontStyle": "",
+           "enableFilter": true,
+           "enableSort": true,
+           "isVisible": true,
+           "isDisabled": false,
+           "isCellEditable": false,
+           "isEditable": false,
+           "isCellVisible": true,
+           "isDerived": false,
+           "label": "end",
+           "isSaveVisible": true,
+           "isDiscardVisible": true,
+           "computedValue": "{{(() => { const tableData = BookingsTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"end\"])) : end })()}}",
+           "sticky": "",
+           "validation": {},
+           "currencyCode": "USD",
+           "decimals": 0.0,
+           "thousandSeparator": true,
+           "notation": "standard",
+           "cellBackground": ""
+          }
+         },
+         "key": "twnopcwifw",
+         "canFreezeColumn": true,
+         "endOfData": false,
+         "rightColumn": 64.0,
+         "textSize": "0.875rem",
+         "widgetId": "bufnrx0g81",
+         "minWidth": 450.0,
+         "tableData": "{{Checker.bookings}}",
+         "label": "Data",
+         "searchKey": "",
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "mobileTopRow": 27.0,
+         "horizontalAlignment": "LEFT",
+         "isVisibleSearch": true,
+         "autoHeightRowCount": 10.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 28.0,
+         "mobileLeftColumn": 0.0,
+         "isVisiblePagination": true,
+         "maxDynamicHeight": 9000.0,
+         "minDynamicHeight": 4.0,
+         "verticalAlignment": "CENTER"
+        },
+        {
+         "resetFormOnClick": false,
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 31.0,
+         "widgetName": "TestsButton",
+         "onClick": "{{Checker.runTests()}}",
+         "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+         "topRow": 46.0,
+         "bottomRow": 50.0,
+         "parentRowSpace": 10.0,
+         "type": "BUTTON_WIDGET",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "dynamicTriggerPathList": [
+          {
+           "key": "onClick"
+          }
+         ],
+         "leftColumn": 0.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "buttonColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "text": "Run T1–T8 (in-platform)",
+         "isDisabled": false,
+         "key": "20i7pyae8c",
+         "rightColumn": 32.0,
+         "isDefaultClickDisabled": true,
+         "widgetId": "xhqljlt5nn",
+         "minWidth": 120.0,
+         "isVisible": true,
+         "recaptchaType": "V3",
+         "version": 1.0,
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "hug",
+         "originalTopRow": 49.0,
+         "disabledWhenInvalid": false,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 18.0,
+         "originalBottomRow": 53.0,
+         "buttonVariant": "SECONDARY",
+         "placement": "CENTER"
+        },
+        {
+         "needsErrorInfo": false,
+         "mobileBottomRow": 31.0,
+         "widgetName": "TestsText",
+         "topRow": 51.0,
+         "bottomRow": 55.0,
+         "parentRowSpace": 10.0,
+         "type": "TEXT_WIDGET",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "overflow": "NONE",
+         "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+         "parentColumnSpace": 9.3125,
+         "leftColumn": 0.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "truncateButtonColor"
+          },
+          {
+           "key": "fontFamily"
+          },
+          {
+           "key": "borderRadius"
+          },
+          {
+           "key": "text"
+          }
+         ],
+         "shouldTruncate": false,
+         "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+         "text": "{{ (appsmith.store.tests || []).map(t => (t.pass ? 'PASS  ' : 'FAIL  ') + t.test + ': expected ' + t.expected + ', observed ' + t.observed).join('\\n') }}",
+         "key": "6ybigxr7x3",
+         "rightColumn": 64.0,
+         "textAlign": "LEFT",
+         "dynamicHeight": "AUTO_HEIGHT",
+         "widgetId": "qhe82aqvxv",
+         "minWidth": 450.0,
+         "isVisible": true,
+         "fontStyle": "BOLD",
+         "textColor": "#231F20",
+         "version": 1.0,
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 54.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 18.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 76.0,
+         "fontSize": "1rem",
+         "minDynamicHeight": 4.0
+        }
+       ]
+      },
+      "layoutOnLoadActions": [],
+      "layoutOnLoadActionErrors": [],
+      "validOnPageLoadActions": true,
+      "id": "Page1",
+      "deleted": false,
+      "policies": [],
+      "userPermissions": []
+     }
+    ],
+    "userPermissions": [],
+    "policyMap": {}
+   },
+   "publishedPage": {
+    "name": "Page1",
+    "slug": "page1",
+    "layouts": [
+     {
+      "viewMode": false,
+      "dsl": {
+       "widgetName": "MainContainer",
+       "backgroundColor": "none",
+       "rightColumn": 4896.0,
+       "snapColumns": 64.0,
+       "detachFromLayout": true,
+       "widgetId": "0",
+       "topRow": 0.0,
+       "bottomRow": 550.0,
+       "containerStyle": "none",
+       "snapRows": 124.0,
+       "parentRowSpace": 1.0,
+       "type": "CANVAS_WIDGET",
+       "canExtend": true,
+       "version": 95.0,
+       "minHeight": 1292.0,
+       "dynamicTriggerPathList": [],
+       "parentColumnSpace": 1.0,
+       "dynamicBindingPathList": [],
+       "leftColumn": 0.0,
+       "children": [
+        {
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 34.0,
+         "widgetName": "CurrentTimeInput",
+         "topRow": 7.0,
+         "bottomRow": 14.0,
+         "parentRowSpace": 10.0,
+         "labelWidth": 5.0,
+         "autoFocus": false,
+         "type": "INPUT_WIDGET_V2",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "resetOnSubmit": true,
+         "leftColumn": 0.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "labelPosition": "Top",
+         "labelStyle": "",
+         "inputType": "TEXT",
+         "isDisabled": false,
+         "key": "zmhvqd4b35",
+         "labelTextSize": "0.875rem",
+         "isRequired": false,
+         "rightColumn": 21.0,
+         "dynamicHeight": "FIXED",
+         "widgetId": "w9rjtuimul",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "showStepArrows": false,
+         "minWidth": 450.0,
+         "isVisible": true,
+         "label": "Current time (HH:MM)",
+         "version": 2.0,
+         "parentId": "0",
+         "labelAlignment": "left",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 6.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 14.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 13.0,
+         "iconAlign": "left",
+         "defaultText": "09:00",
+         "minDynamicHeight": 4.0
+        },
+        {
+         "needsErrorInfo": false,
+         "mobileBottomRow": 31.0,
+         "widgetName": "TitleText",
+         "topRow": 0.0,
+         "bottomRow": 6.0,
+         "parentRowSpace": 10.0,
+         "type": "TEXT_WIDGET",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "overflow": "NONE",
+         "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+         "parentColumnSpace": 9.3125,
+         "leftColumn": 0.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "truncateButtonColor"
+          },
+          {
+           "key": "fontFamily"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "shouldTruncate": false,
+         "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+         "text": "Smart Campus Room Availability — Boreal Lab (low-code: Appsmith)",
+         "key": "6ybigxr7x3",
+         "rightColumn": 64.0,
+         "textAlign": "LEFT",
+         "dynamicHeight": "AUTO_HEIGHT",
+         "widgetId": "ebik2ofxd7",
+         "minWidth": 450.0,
+         "isVisible": true,
+         "fontStyle": "BOLD",
+         "textColor": "#231F20",
+         "version": 1.0,
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 0.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 18.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 5.0,
+         "fontSize": "1.25rem",
+         "minDynamicHeight": 4.0
+        },
+        {
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 34.0,
+         "widgetName": "StartTimeInput",
+         "topRow": 7.0,
+         "bottomRow": 14.0,
+         "parentRowSpace": 10.0,
+         "labelWidth": 5.0,
+         "autoFocus": false,
+         "type": "INPUT_WIDGET_V2",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "resetOnSubmit": true,
+         "leftColumn": 21.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "labelPosition": "Top",
+         "labelStyle": "",
+         "inputType": "TEXT",
+         "isDisabled": false,
+         "key": "zmhvqd4b35",
+         "labelTextSize": "0.875rem",
+         "isRequired": false,
+         "rightColumn": 42.0,
+         "dynamicHeight": "FIXED",
+         "widgetId": "vawo5ld2uz",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "showStepArrows": false,
+         "minWidth": 450.0,
+         "isVisible": true,
+         "label": "Start time (HH:MM)",
+         "version": 2.0,
+         "parentId": "0",
+         "labelAlignment": "left",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 6.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 14.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 13.0,
+         "iconAlign": "left",
+         "defaultText": "12:00",
+         "minDynamicHeight": 4.0
+        },
+        {
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 34.0,
+         "widgetName": "DurationInput",
+         "topRow": 7.0,
+         "bottomRow": 14.0,
+         "parentRowSpace": 10.0,
+         "labelWidth": 5.0,
+         "autoFocus": false,
+         "type": "INPUT_WIDGET_V2",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "resetOnSubmit": true,
+         "leftColumn": 42.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "labelPosition": "Top",
+         "labelStyle": "",
+         "inputType": "NUMBER",
+         "isDisabled": false,
+         "key": "zmhvqd4b35",
+         "labelTextSize": "0.875rem",
+         "isRequired": false,
+         "rightColumn": 64.0,
+         "dynamicHeight": "FIXED",
+         "widgetId": "1oiy18qwr9",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "showStepArrows": false,
+         "minWidth": 450.0,
+         "isVisible": true,
+         "label": "Duration (minutes)",
+         "version": 2.0,
+         "parentId": "0",
+         "labelAlignment": "left",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 6.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 14.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 13.0,
+         "iconAlign": "left",
+         "defaultText": "60",
+         "minDynamicHeight": 4.0
+        },
+        {
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 31.0,
+         "widgetName": "BlockedSwitch",
+         "topRow": 15.0,
+         "bottomRow": 19.0,
+         "parentRowSpace": 10.0,
+         "type": "SWITCH_WIDGET",
+         "alignWidget": "LEFT",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "leftColumn": 0.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          }
+         ],
+         "labelPosition": "Left",
+         "isDisabled": false,
+         "key": "qr5iktziqb",
+         "rightColumn": 32.0,
+         "dynamicHeight": "AUTO_HEIGHT",
+         "widgetId": "xjkg0o8o9s",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "isVisible": true,
+         "label": "Room blocked (maintenance)",
+         "defaultSwitchState": false,
+         "version": 1.0,
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 14.0,
+         "mobileLeftColumn": 22.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 18.0,
+         "minDynamicHeight": 4.0
+        },
+        {
+         "resetFormOnClick": false,
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 31.0,
+         "widgetName": "CheckButton",
+         "onClick": "{{Checker.check()}}",
+         "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+         "topRow": 15.0,
+         "bottomRow": 19.0,
+         "parentRowSpace": 10.0,
+         "type": "BUTTON_WIDGET",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "dynamicTriggerPathList": [
+          {
+           "key": "onClick"
+          }
+         ],
+         "leftColumn": 32.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "buttonColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "text": "Check availability",
+         "isDisabled": false,
+         "key": "20i7pyae8c",
+         "rightColumn": 64.0,
+         "isDefaultClickDisabled": true,
+         "widgetId": "0o86wl8wod",
+         "minWidth": 120.0,
+         "isVisible": true,
+         "recaptchaType": "V3",
+         "version": 1.0,
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "hug",
+         "originalTopRow": 14.0,
+         "disabledWhenInvalid": false,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 18.0,
+         "originalBottomRow": 18.0,
+         "buttonVariant": "PRIMARY",
+         "placement": "CENTER"
+        },
+        {
+         "needsErrorInfo": false,
+         "mobileBottomRow": 31.0,
+         "widgetName": "ResultText",
+         "topRow": 20.0,
+         "bottomRow": 24.0,
+         "parentRowSpace": 10.0,
+         "type": "TEXT_WIDGET",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "overflow": "NONE",
+         "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+         "parentColumnSpace": 9.3125,
+         "leftColumn": 0.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "truncateButtonColor"
+          },
+          {
+           "key": "fontFamily"
+          },
+          {
+           "key": "borderRadius"
+          },
+          {
+           "key": "text"
+          }
+         ],
+         "shouldTruncate": false,
+         "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+         "text": "{{ appsmith.store.result ? (appsmith.store.result.kind === 'validation' ? 'Invalid input' : (appsmith.store.result.available ? 'AVAILABLE' : 'UNAVAILABLE')) + ' — reason code: ' + appsmith.store.result.reasonCode + ' — ' + appsmith.store.result.message : 'Press Check availability to see the decision.' }}",
+         "key": "6ybigxr7x3",
+         "rightColumn": 64.0,
+         "textAlign": "LEFT",
+         "dynamicHeight": "AUTO_HEIGHT",
+         "widgetId": "9fjrx9p6pe",
+         "minWidth": 450.0,
+         "isVisible": true,
+         "fontStyle": "BOLD",
+         "textColor": "#231F20",
+         "version": 1.0,
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 19.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 18.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 27.0,
+         "fontSize": "1rem",
+         "minDynamicHeight": 4.0
+        },
+        {
+         "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+         "borderColor": "#E0DEDE",
+         "isVisibleDownload": true,
+         "topRow": 25.0,
+         "isSortable": true,
+         "type": "TABLE_WIDGET_V2",
+         "inlineEditingSaveOption": "ROW_LEVEL",
+         "animateLoading": true,
+         "dynamicBindingPathList": [
+          {
+           "key": "accentColor"
+          },
+          {
+           "key": "borderRadius"
+          },
+          {
+           "key": "boxShadow"
+          },
+          {
+           "key": "tableData"
+          },
+          {
+           "key": "primaryColumns.id.computedValue"
+          },
+          {
+           "key": "primaryColumns.title.computedValue"
+          },
+          {
+           "key": "primaryColumns.start.computedValue"
+          },
+          {
+           "key": "primaryColumns.end.computedValue"
+          }
+         ],
+         "leftColumn": 0.0,
+         "delimiter": ",",
+         "customIsLoadingValue": "",
+         "defaultSelectedRowIndex": 0.0,
+         "flexVerticalAlignment": "start",
+         "cachedTableData": {},
+         "dynamicHeight": "FIXED",
+         "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+         "isVisibleFilters": false,
+         "isVisible": true,
+         "enableClientSideSearch": true,
+         "version": 2.0,
+         "totalRecordsCount": 0.0,
+         "isLoading": false,
+         "childStylesheet": {
+          "button": {
+           "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "boxShadow": "none"
+          },
+          "menuButton": {
+           "menuColor": "{{appsmith.theme.colors.primaryColor}}",
+           "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "boxShadow": "none"
+          },
+          "iconButton": {
+           "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "boxShadow": "none"
+          },
+          "editActions": {
+           "saveButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "saveBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+           "discardButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+           "discardBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}"
+          }
+         },
+         "customIsLoading": false,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "columnUpdatedAt": 1795691655437.0,
+         "originalBottomRow": 48.0,
+         "defaultSelectedRowIndices": [
+          0.0
+         ],
+         "needsErrorInfo": false,
+         "mobileBottomRow": 55.0,
+         "widgetName": "BookingsTable",
+         "defaultPageSize": 0.0,
+         "columnOrder": [
+          "id",
+          "title",
+          "start",
+          "end"
+         ],
+         "dynamicPropertyPathList": [],
+         "bottomRow": 45.0,
+         "columnWidthMap": {},
+         "parentRowSpace": 10.0,
+         "mobileRightColumn": 34.0,
+         "parentColumnSpace": 9.3125,
+         "dynamicTriggerPathList": [],
+         "borderWidth": "1",
+         "primaryColumns": {
+          "id": {
+           "allowCellWrapping": false,
+           "allowHeaderWrapping": false,
+           "allowSameOptionsInNewRow": true,
+           "index": 0.0,
+           "width": 150.0,
+           "originalId": "id",
+           "id": "id",
+           "alias": "id",
+           "horizontalAlignment": "LEFT",
+           "verticalAlignment": "CENTER",
+           "columnType": "text",
+           "textColor": "",
+           "textSize": "0.875rem",
+           "fontStyle": "",
+           "enableFilter": true,
+           "enableSort": true,
+           "isVisible": true,
+           "isDisabled": false,
+           "isCellEditable": false,
+           "isEditable": false,
+           "isCellVisible": true,
+           "isDerived": false,
+           "label": "id",
+           "isSaveVisible": true,
+           "isDiscardVisible": true,
+           "computedValue": "{{(() => { const tableData = BookingsTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"id\"])) : id })()}}",
+           "sticky": "",
+           "validation": {},
+           "currencyCode": "USD",
+           "decimals": 0.0,
+           "thousandSeparator": true,
+           "notation": "standard",
+           "cellBackground": ""
+          },
+          "title": {
+           "allowCellWrapping": false,
+           "allowHeaderWrapping": false,
+           "allowSameOptionsInNewRow": true,
+           "index": 1.0,
+           "width": 150.0,
+           "originalId": "title",
+           "id": "title",
+           "alias": "title",
+           "horizontalAlignment": "LEFT",
+           "verticalAlignment": "CENTER",
+           "columnType": "text",
+           "textColor": "",
+           "textSize": "0.875rem",
+           "fontStyle": "",
+           "enableFilter": true,
+           "enableSort": true,
+           "isVisible": true,
+           "isDisabled": false,
+           "isCellEditable": false,
+           "isEditable": false,
+           "isCellVisible": true,
+           "isDerived": false,
+           "label": "title",
+           "isSaveVisible": true,
+           "isDiscardVisible": true,
+           "computedValue": "{{(() => { const tableData = BookingsTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"title\"])) : title })()}}",
+           "sticky": "",
+           "validation": {},
+           "currencyCode": "USD",
+           "decimals": 0.0,
+           "thousandSeparator": true,
+           "notation": "standard",
+           "cellBackground": ""
+          },
+          "start": {
+           "allowCellWrapping": false,
+           "allowHeaderWrapping": false,
+           "allowSameOptionsInNewRow": true,
+           "index": 2.0,
+           "width": 150.0,
+           "originalId": "start",
+           "id": "start",
+           "alias": "start",
+           "horizontalAlignment": "LEFT",
+           "verticalAlignment": "CENTER",
+           "columnType": "text",
+           "textColor": "",
+           "textSize": "0.875rem",
+           "fontStyle": "",
+           "enableFilter": true,
+           "enableSort": true,
+           "isVisible": true,
+           "isDisabled": false,
+           "isCellEditable": false,
+           "isEditable": false,
+           "isCellVisible": true,
+           "isDerived": false,
+           "label": "start",
+           "isSaveVisible": true,
+           "isDiscardVisible": true,
+           "computedValue": "{{(() => { const tableData = BookingsTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"start\"])) : start })()}}",
+           "sticky": "",
+           "validation": {},
+           "currencyCode": "USD",
+           "decimals": 0.0,
+           "thousandSeparator": true,
+           "notation": "standard",
+           "cellBackground": ""
+          },
+          "end": {
+           "allowCellWrapping": false,
+           "allowHeaderWrapping": false,
+           "allowSameOptionsInNewRow": true,
+           "index": 3.0,
+           "width": 150.0,
+           "originalId": "end",
+           "id": "end",
+           "alias": "end",
+           "horizontalAlignment": "LEFT",
+           "verticalAlignment": "CENTER",
+           "columnType": "text",
+           "textColor": "",
+           "textSize": "0.875rem",
+           "fontStyle": "",
+           "enableFilter": true,
+           "enableSort": true,
+           "isVisible": true,
+           "isDisabled": false,
+           "isCellEditable": false,
+           "isEditable": false,
+           "isCellVisible": true,
+           "isDerived": false,
+           "label": "end",
+           "isSaveVisible": true,
+           "isDiscardVisible": true,
+           "computedValue": "{{(() => { const tableData = BookingsTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (currentRow[\"end\"])) : end })()}}",
+           "sticky": "",
+           "validation": {},
+           "currencyCode": "USD",
+           "decimals": 0.0,
+           "thousandSeparator": true,
+           "notation": "standard",
+           "cellBackground": ""
+          }
+         },
+         "key": "twnopcwifw",
+         "canFreezeColumn": true,
+         "endOfData": false,
+         "rightColumn": 64.0,
+         "textSize": "0.875rem",
+         "widgetId": "bufnrx0g81",
+         "minWidth": 450.0,
+         "tableData": "{{Checker.bookings}}",
+         "label": "Data",
+         "searchKey": "",
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "mobileTopRow": 27.0,
+         "horizontalAlignment": "LEFT",
+         "isVisibleSearch": true,
+         "autoHeightRowCount": 10.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 28.0,
+         "mobileLeftColumn": 0.0,
+         "isVisiblePagination": true,
+         "maxDynamicHeight": 9000.0,
+         "minDynamicHeight": 4.0,
+         "verticalAlignment": "CENTER"
+        },
+        {
+         "resetFormOnClick": false,
+         "needsErrorInfo": false,
+         "boxShadow": "none",
+         "mobileBottomRow": 31.0,
+         "widgetName": "TestsButton",
+         "onClick": "{{Checker.runTests()}}",
+         "buttonColor": "{{appsmith.theme.colors.primaryColor}}",
+         "topRow": 46.0,
+         "bottomRow": 50.0,
+         "parentRowSpace": 10.0,
+         "type": "BUTTON_WIDGET",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "parentColumnSpace": 9.3125,
+         "dynamicTriggerPathList": [
+          {
+           "key": "onClick"
+          }
+         ],
+         "leftColumn": 0.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "buttonColor"
+          },
+          {
+           "key": "borderRadius"
+          }
+         ],
+         "text": "Run T1–T8 (in-platform)",
+         "isDisabled": false,
+         "key": "20i7pyae8c",
+         "rightColumn": 32.0,
+         "isDefaultClickDisabled": true,
+         "widgetId": "xhqljlt5nn",
+         "minWidth": 120.0,
+         "isVisible": true,
+         "recaptchaType": "V3",
+         "version": 1.0,
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "hug",
+         "originalTopRow": 49.0,
+         "disabledWhenInvalid": false,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 18.0,
+         "originalBottomRow": 53.0,
+         "buttonVariant": "SECONDARY",
+         "placement": "CENTER"
+        },
+        {
+         "needsErrorInfo": false,
+         "mobileBottomRow": 31.0,
+         "widgetName": "TestsText",
+         "topRow": 51.0,
+         "bottomRow": 55.0,
+         "parentRowSpace": 10.0,
+         "type": "TEXT_WIDGET",
+         "mobileRightColumn": 34.0,
+         "animateLoading": true,
+         "overflow": "NONE",
+         "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+         "parentColumnSpace": 9.3125,
+         "leftColumn": 0.0,
+         "dynamicBindingPathList": [
+          {
+           "key": "truncateButtonColor"
+          },
+          {
+           "key": "fontFamily"
+          },
+          {
+           "key": "borderRadius"
+          },
+          {
+           "key": "text"
+          }
+         ],
+         "shouldTruncate": false,
+         "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+         "text": "{{ (appsmith.store.tests || []).map(t => (t.pass ? 'PASS  ' : 'FAIL  ') + t.test + ': expected ' + t.expected + ', observed ' + t.observed).join('\\n') }}",
+         "key": "6ybigxr7x3",
+         "rightColumn": 64.0,
+         "textAlign": "LEFT",
+         "dynamicHeight": "AUTO_HEIGHT",
+         "widgetId": "qhe82aqvxv",
+         "minWidth": 450.0,
+         "isVisible": true,
+         "fontStyle": "BOLD",
+         "textColor": "#231F20",
+         "version": 1.0,
+         "parentId": "0",
+         "renderMode": "CANVAS",
+         "isLoading": false,
+         "mobileTopRow": 27.0,
+         "responsiveBehavior": "fill",
+         "originalTopRow": 54.0,
+         "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+         "mobileLeftColumn": 18.0,
+         "maxDynamicHeight": 9000.0,
+         "originalBottomRow": 76.0,
+         "fontSize": "1rem",
+         "minDynamicHeight": 4.0
+        }
+       ]
+      },
+      "layoutOnLoadActions": [],
+      "layoutOnLoadActionErrors": [],
+      "validOnPageLoadActions": true,
+      "id": "Page1",
+      "deleted": false,
+      "policies": [],
+      "userPermissions": []
+     }
+    ],
+    "userPermissions": [],
+    "policyMap": {}
+   },
+   "gitSyncId": "6b0812e5a11da8c85e01ac9d_8ed23c5d-e71e-4c65-93c3-0533aab97c3b",
+   "deleted": false
+  }
+ ],
+ "actionList": [
+  {
+   "pluginType": "JS",
+   "pluginId": "js-plugin",
+   "unpublishedAction": {
+    "name": "toMin",
+    "fullyQualifiedName": "Checker.toMin",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Checker",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function (t) {\n  const m = (/^([01]?\\d|2[0-3]):([0-5]\\d)$/).exec(String(t || \"\").trim());\n  return m ? Number(m[1]) * 60 + Number(m[2]) : null;\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": [
+      {
+       "name": "t"
+      }
+     ]
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function (t) {\n  const m = (/^([01]?\\d|2[0-3]):([0-5]\\d)$/).exec(String(t || \"\").trim());\n  return m ? Number(m[1]) * 60 + Number(m[2]) : null;\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-26T11:13:02Z"
+   },
+   "publishedAction": {
+    "name": "toMin",
+    "fullyQualifiedName": "Checker.toMin",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Checker",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function (t) {\n  const m = (/^([01]?\\d|2[0-3]):([0-5]\\d)$/).exec(String(t || \"\").trim());\n  return m ? Number(m[1]) * 60 + Number(m[2]) : null;\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": [
+      {
+       "name": "t"
+      }
+     ]
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function (t) {\n  const m = (/^([01]?\\d|2[0-3]):([0-5]\\d)$/).exec(String(t || \"\").trim());\n  return m ? Number(m[1]) * 60 + Number(m[2]) : null;\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-26T11:13:02Z"
+   },
+   "gitSyncId": "6b0812e5a11da8c85e01ac9d_693402e0-c66b-488a-8b52-720be38a4f7d",
+   "id": "Page1_Checker.toMin",
+   "deleted": false
+  },
+  {
+   "pluginType": "JS",
+   "pluginId": "js-plugin",
+   "unpublishedAction": {
+    "name": "result",
+    "fullyQualifiedName": "Checker.result",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Checker",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function (code, kind) {\n  return {\n    available: code === \"AVAILABLE\",\n    reasonCode: code,\n    message: Checker.messages[code],\n    kind: kind\n  };\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": [
+      {
+       "name": "code"
+      },
+      {
+       "name": "kind"
+      }
+     ]
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function (code, kind) {\n  return {\n    available: code === \"AVAILABLE\",\n    reasonCode: code,\n    message: Checker.messages[code],\n    kind: kind\n  };\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-26T11:13:02Z"
+   },
+   "publishedAction": {
+    "name": "result",
+    "fullyQualifiedName": "Checker.result",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Checker",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function (code, kind) {\n  return {\n    available: code === \"AVAILABLE\",\n    reasonCode: code,\n    message: Checker.messages[code],\n    kind: kind\n  };\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": [
+      {
+       "name": "code"
+      },
+      {
+       "name": "kind"
+      }
+     ]
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function (code, kind) {\n  return {\n    available: code === \"AVAILABLE\",\n    reasonCode: code,\n    message: Checker.messages[code],\n    kind: kind\n  };\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-26T11:13:02Z"
+   },
+   "gitSyncId": "6b0812e5a11da8c85e01ac9d_80a39636-69a0-4a56-8e57-b430ff346cb6",
+   "id": "Page1_Checker.result",
+   "deleted": false
+  },
+  {
+   "pluginType": "JS",
+   "pluginId": "js-plugin",
+   "unpublishedAction": {
+    "name": "evaluate",
+    "fullyQualifiedName": "Checker.evaluate",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Checker",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function (currentTime, startTime, durationText, roomBlocked) {\n  const current = Checker.toMin(currentTime || \"09:00\");\n  const start = Checker.toMin(startTime);\n  if (start === null || current === null) return Checker.result(\"INVALID_TIME\", \"validation\");\n  const d = String(durationText ?? \"\").trim();\n  const duration = (/^-?\\d+$/).test(d) ? Number(d) : null;\n  if (duration === null || duration <= 0 || duration > 120) return Checker.result(\"INVALID_DURATION\", \"validation\");\n  const end = start + duration;\n  if (end > 1440) return Checker.result(\"INVALID_RANGE\", \"validation\");\n  if (start <= current) return Checker.result(\"PAST_START\", \"validation\");\n  if (roomBlocked) return Checker.result(\"ROOM_BLOCKED\", \"decision\");\n  const overlap = Checker.bookings.find(b => start < Checker.toMin(b.end) && end > Checker.toMin(b.start));\n  if (overlap) return Checker.result(\"OVERLAP\", \"decision\");\n  return Checker.result(\"AVAILABLE\", \"decision\");\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": [
+      {
+       "name": "currentTime"
+      },
+      {
+       "name": "startTime"
+      },
+      {
+       "name": "durationText"
+      },
+      {
+       "name": "roomBlocked"
+      }
+     ]
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function (currentTime, startTime, durationText, roomBlocked) {\n  const current = Checker.toMin(currentTime || \"09:00\");\n  const start = Checker.toMin(startTime);\n  if (start === null || current === null) return Checker.result(\"INVALID_TIME\", \"validation\");\n  const d = String(durationText ?? \"\").trim();\n  const duration = (/^-?\\d+$/).test(d) ? Number(d) : null;\n  if (duration === null || duration <= 0 || duration > 120) return Checker.result(\"INVALID_DURATION\", \"validation\");\n  const end = start + duration;\n  if (end > 1440) return Checker.result(\"INVALID_RANGE\", \"validation\");\n  if (start <= current) return Checker.result(\"PAST_START\", \"validation\");\n  if (roomBlocked) return Checker.result(\"ROOM_BLOCKED\", \"decision\");\n  const overlap = Checker.bookings.find(b => start < Checker.toMin(b.end) && end > Checker.toMin(b.start));\n  if (overlap) return Checker.result(\"OVERLAP\", \"decision\");\n  return Checker.result(\"AVAILABLE\", \"decision\");\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-26T11:13:02Z"
+   },
+   "publishedAction": {
+    "name": "evaluate",
+    "fullyQualifiedName": "Checker.evaluate",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Checker",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function (currentTime, startTime, durationText, roomBlocked) {\n  const current = Checker.toMin(currentTime || \"09:00\");\n  const start = Checker.toMin(startTime);\n  if (start === null || current === null) return Checker.result(\"INVALID_TIME\", \"validation\");\n  const d = String(durationText ?? \"\").trim();\n  const duration = (/^-?\\d+$/).test(d) ? Number(d) : null;\n  if (duration === null || duration <= 0 || duration > 120) return Checker.result(\"INVALID_DURATION\", \"validation\");\n  const end = start + duration;\n  if (end > 1440) return Checker.result(\"INVALID_RANGE\", \"validation\");\n  if (start <= current) return Checker.result(\"PAST_START\", \"validation\");\n  if (roomBlocked) return Checker.result(\"ROOM_BLOCKED\", \"decision\");\n  const overlap = Checker.bookings.find(b => start < Checker.toMin(b.end) && end > Checker.toMin(b.start));\n  if (overlap) return Checker.result(\"OVERLAP\", \"decision\");\n  return Checker.result(\"AVAILABLE\", \"decision\");\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": [
+      {
+       "name": "currentTime"
+      },
+      {
+       "name": "startTime"
+      },
+      {
+       "name": "durationText"
+      },
+      {
+       "name": "roomBlocked"
+      }
+     ]
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function (currentTime, startTime, durationText, roomBlocked) {\n  const current = Checker.toMin(currentTime || \"09:00\");\n  const start = Checker.toMin(startTime);\n  if (start === null || current === null) return Checker.result(\"INVALID_TIME\", \"validation\");\n  const d = String(durationText ?? \"\").trim();\n  const duration = (/^-?\\d+$/).test(d) ? Number(d) : null;\n  if (duration === null || duration <= 0 || duration > 120) return Checker.result(\"INVALID_DURATION\", \"validation\");\n  const end = start + duration;\n  if (end > 1440) return Checker.result(\"INVALID_RANGE\", \"validation\");\n  if (start <= current) return Checker.result(\"PAST_START\", \"validation\");\n  if (roomBlocked) return Checker.result(\"ROOM_BLOCKED\", \"decision\");\n  const overlap = Checker.bookings.find(b => start < Checker.toMin(b.end) && end > Checker.toMin(b.start));\n  if (overlap) return Checker.result(\"OVERLAP\", \"decision\");\n  return Checker.result(\"AVAILABLE\", \"decision\");\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-26T11:13:02Z"
+   },
+   "gitSyncId": "6b0812e5a11da8c85e01ac9d_4d1c8d96-bc97-4356-ba83-84360a09f3e6",
+   "id": "Page1_Checker.evaluate",
+   "deleted": false
+  },
+  {
+   "pluginType": "JS",
+   "pluginId": "js-plugin",
+   "unpublishedAction": {
+    "name": "check",
+    "fullyQualifiedName": "Checker.check",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Checker",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function () {\n  const r = Checker.evaluate(CurrentTimeInput.text, StartTimeInput.text, DurationInput.text, BlockedSwitch.isSwitchedOn);\n  storeValue(\"result\", r);\n  return r;\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": []
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function () {\n  const r = Checker.evaluate(CurrentTimeInput.text, StartTimeInput.text, DurationInput.text, BlockedSwitch.isSwitchedOn);\n  storeValue(\"result\", r);\n  return r;\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-26T11:13:02Z"
+   },
+   "publishedAction": {
+    "name": "check",
+    "fullyQualifiedName": "Checker.check",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Checker",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function () {\n  const r = Checker.evaluate(CurrentTimeInput.text, StartTimeInput.text, DurationInput.text, BlockedSwitch.isSwitchedOn);\n  storeValue(\"result\", r);\n  return r;\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": []
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function () {\n  const r = Checker.evaluate(CurrentTimeInput.text, StartTimeInput.text, DurationInput.text, BlockedSwitch.isSwitchedOn);\n  storeValue(\"result\", r);\n  return r;\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-26T11:13:02Z"
+   },
+   "gitSyncId": "6b0812e5a11da8c85e01ac9d_0eeec267-0d35-40fe-9a04-4dfcfc77ba1c",
+   "id": "Page1_Checker.check",
+   "deleted": false
+  },
+  {
+   "pluginType": "JS",
+   "pluginId": "js-plugin",
+   "unpublishedAction": {
+    "name": "runTests",
+    "fullyQualifiedName": "Checker.runTests",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Checker",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function () {\n  const before = JSON.stringify(Checker.bookings);\n  const cases = [[\"T1 valid free interval\", \"12:00\", \"60\", false, \"AVAILABLE\"], [\"T2 overlap\", \"10:30\", \"60\", false, \"OVERLAP\"], [\"T3 blocked room\", \"12:00\", \"60\", true, \"ROOM_BLOCKED\"], [\"T4 duration 0\", \"12:00\", \"0\", false, \"INVALID_DURATION\"], [\"T5 duration 121\", \"12:00\", \"121\", false, \"INVALID_DURATION\"], [\"T6 past start\", \"08:30\", \"30\", false, \"PAST_START\"], [\"T7 adjacent interval\", \"11:00\", \"60\", false, \"AVAILABLE\"]];\n  const rows = cases.map(c => {\n    const r = Checker.evaluate(\"09:00\", c[1], c[2], c[3]);\n    return {\n      test: c[0],\n      expected: c[4],\n      observed: r.reasonCode,\n      pass: r.reasonCode === c[4]\n    };\n  });\n  const unchanged = JSON.stringify(Checker.bookings) === before;\n  rows.push({\n    test: \"T8 bookings unchanged\",\n    expected: \"unchanged\",\n    observed: unchanged ? \"unchanged\" : \"changed\",\n    pass: unchanged\n  });\n  storeValue(\"tests\", rows);\n  return rows;\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": []
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function () {\n  const before = JSON.stringify(Checker.bookings);\n  const cases = [[\"T1 valid free interval\", \"12:00\", \"60\", false, \"AVAILABLE\"], [\"T2 overlap\", \"10:30\", \"60\", false, \"OVERLAP\"], [\"T3 blocked room\", \"12:00\", \"60\", true, \"ROOM_BLOCKED\"], [\"T4 duration 0\", \"12:00\", \"0\", false, \"INVALID_DURATION\"], [\"T5 duration 121\", \"12:00\", \"121\", false, \"INVALID_DURATION\"], [\"T6 past start\", \"08:30\", \"30\", false, \"PAST_START\"], [\"T7 adjacent interval\", \"11:00\", \"60\", false, \"AVAILABLE\"]];\n  const rows = cases.map(c => {\n    const r = Checker.evaluate(\"09:00\", c[1], c[2], c[3]);\n    return {\n      test: c[0],\n      expected: c[4],\n      observed: r.reasonCode,\n      pass: r.reasonCode === c[4]\n    };\n  });\n  const unchanged = JSON.stringify(Checker.bookings) === before;\n  rows.push({\n    test: \"T8 bookings unchanged\",\n    expected: \"unchanged\",\n    observed: unchanged ? \"unchanged\" : \"changed\",\n    pass: unchanged\n  });\n  storeValue(\"tests\", rows);\n  return rows;\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-26T11:13:02Z"
+   },
+   "publishedAction": {
+    "name": "runTests",
+    "fullyQualifiedName": "Checker.runTests",
+    "datasource": {
+     "name": "UNUSED_DATASOURCE",
+     "pluginId": "js-plugin",
+     "messages": [],
+     "isAutoGenerated": false,
+     "deleted": false,
+     "policyMap": {},
+     "policies": [],
+     "userPermissions": []
+    },
+    "pageId": "Page1",
+    "collectionId": "Page1_Checker",
+    "actionConfiguration": {
+     "timeoutInMillisecond": 10000.0,
+     "paginationType": "NONE",
+     "encodeParamsToggle": true,
+     "body": "function () {\n  const before = JSON.stringify(Checker.bookings);\n  const cases = [[\"T1 valid free interval\", \"12:00\", \"60\", false, \"AVAILABLE\"], [\"T2 overlap\", \"10:30\", \"60\", false, \"OVERLAP\"], [\"T3 blocked room\", \"12:00\", \"60\", true, \"ROOM_BLOCKED\"], [\"T4 duration 0\", \"12:00\", \"0\", false, \"INVALID_DURATION\"], [\"T5 duration 121\", \"12:00\", \"121\", false, \"INVALID_DURATION\"], [\"T6 past start\", \"08:30\", \"30\", false, \"PAST_START\"], [\"T7 adjacent interval\", \"11:00\", \"60\", false, \"AVAILABLE\"]];\n  const rows = cases.map(c => {\n    const r = Checker.evaluate(\"09:00\", c[1], c[2], c[3]);\n    return {\n      test: c[0],\n      expected: c[4],\n      observed: r.reasonCode,\n      pass: r.reasonCode === c[4]\n    };\n  });\n  const unchanged = JSON.stringify(Checker.bookings) === before;\n  rows.push({\n    test: \"T8 bookings unchanged\",\n    expected: \"unchanged\",\n    observed: unchanged ? \"unchanged\" : \"changed\",\n    pass: unchanged\n  });\n  storeValue(\"tests\", rows);\n  return rows;\n}",
+     "selfReferencingDataPaths": [],
+     "jsArguments": []
+    },
+    "runBehaviour": "MANUAL",
+    "dynamicBindingPathList": [
+     {
+      "key": "body"
+     }
+    ],
+    "isValid": true,
+    "invalids": [],
+    "messages": [],
+    "jsonPathKeys": [
+     "function () {\n  const before = JSON.stringify(Checker.bookings);\n  const cases = [[\"T1 valid free interval\", \"12:00\", \"60\", false, \"AVAILABLE\"], [\"T2 overlap\", \"10:30\", \"60\", false, \"OVERLAP\"], [\"T3 blocked room\", \"12:00\", \"60\", true, \"ROOM_BLOCKED\"], [\"T4 duration 0\", \"12:00\", \"0\", false, \"INVALID_DURATION\"], [\"T5 duration 121\", \"12:00\", \"121\", false, \"INVALID_DURATION\"], [\"T6 past start\", \"08:30\", \"30\", false, \"PAST_START\"], [\"T7 adjacent interval\", \"11:00\", \"60\", false, \"AVAILABLE\"]];\n  const rows = cases.map(c => {\n    const r = Checker.evaluate(\"09:00\", c[1], c[2], c[3]);\n    return {\n      test: c[0],\n      expected: c[4],\n      observed: r.reasonCode,\n      pass: r.reasonCode === c[4]\n    };\n  });\n  const unchanged = JSON.stringify(Checker.bookings) === before;\n  rows.push({\n    test: \"T8 bookings unchanged\",\n    expected: \"unchanged\",\n    observed: unchanged ? \"unchanged\" : \"changed\",\n    pass: unchanged\n  });\n  storeValue(\"tests\", rows);\n  return rows;\n}"
+    ],
+    "userSetOnLoad": false,
+    "confirmBeforeExecute": false,
+    "policyMap": {},
+    "userPermissions": [],
+    "createdAt": "2026-11-26T11:13:02Z"
+   },
+   "gitSyncId": "6b0812e5a11da8c85e01ac9d_e88e7258-6a68-4111-9fbb-a0934b123be6",
+   "id": "Page1_Checker.runTests",
+   "deleted": false
+  }
+ ],
+ "actionCollectionList": [
+  {
+   "unpublishedCollection": {
+    "name": "Checker",
+    "pageId": "Page1",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "actions": [],
+    "archivedActions": [],
+    "body": "export default {\n\t// Fixed fictional bookings of the one room (same as the code-based solution: Boreal Lab)\n\tbookings: [\n\t\t{ id: \"b3\", title: \"Lab Session A\", start: \"10:00\", end: \"11:00\" },\n\t\t{ id: \"b4\", title: \"Lab Session B\", start: \"14:00\", end: \"15:00\" }\n\t],\n\tmessages: {\n\t\tINVALID_TIME: \"Enter a valid start time in HH:MM format (for example 12:00).\",\n\t\tINVALID_DURATION: \"Enter a whole number of minutes greater than 0 and at most 120.\",\n\t\tINVALID_RANGE: \"The booking would end after 24:00. Choose an earlier start or a shorter duration.\",\n\t\tPAST_START: \"The start time must be later than the current time.\",\n\t\tOVERLAP: \"Unavailable: this time overlaps an existing booking.\",\n\t\tROOM_BLOCKED: \"Unavailable: the room is blocked for maintenance.\",\n\t\tAVAILABLE: \"Available: the room is free for the requested time.\"\n\t},\n\ttoMin (t) {\n\t\tconst m = /^([01]?\\d|2[0-3]):([0-5]\\d)$/.exec(String(t || \"\").trim());\n\t\treturn m ? Number(m[1]) * 60 + Number(m[2]) : null;\n\t},\n\tresult (code, kind) {\n\t\treturn { available: code === \"AVAILABLE\", reasonCode: code, message: this.messages[code], kind: kind };\n\t},\n\t// Same order as the contract: validation first, then blocked, overlap, available\n\tevaluate (currentTime, startTime, durationText, roomBlocked) {\n\t\tconst current = this.toMin(currentTime || \"09:00\");\n\t\tconst start = this.toMin(startTime);\n\t\tif (start === null || current === null) return this.result(\"INVALID_TIME\", \"validation\");\n\t\tconst d = String(durationText ?? \"\").trim();\n\t\tconst duration = /^-?\\d+$/.test(d) ? Number(d) : null;\n\t\tif (duration === null || duration <= 0 || duration > 120) return this.result(\"INVALID_DURATION\", \"validation\");\n\t\tconst end = start + duration;\n\t\tif (end > 1440) return this.result(\"INVALID_RANGE\", \"validation\");\n\t\tif (start <= current) return this.result(\"PAST_START\", \"validation\");\n\t\tif (roomBlocked) return this.result(\"ROOM_BLOCKED\", \"decision\");\n\t\tconst overlap = this.bookings.find(b => start < this.toMin(b.end) && end > this.toMin(b.start));\n\t\tif (overlap) return this.result(\"OVERLAP\", \"decision\");\n\t\treturn this.result(\"AVAILABLE\", \"decision\");\n\t},\n\tcheck () {\n\t\tconst r = this.evaluate(CurrentTimeInput.text, StartTimeInput.text, DurationInput.text, BlockedSwitch.isSwitchedOn);\n\t\tstoreValue(\"result\", r);\n\t\treturn r;\n\t},\n\t// T1-T8 inside the platform (T8: bookings unchanged after all checks)\n\trunTests () {\n\t\tconst before = JSON.stringify(this.bookings);\n\t\tconst cases = [\n\t\t\t[\"T1 valid free interval\", \"12:00\", \"60\", false, \"AVAILABLE\"],\n\t\t\t[\"T2 overlap\", \"10:30\", \"60\", false, \"OVERLAP\"],\n\t\t\t[\"T3 blocked room\", \"12:00\", \"60\", true, \"ROOM_BLOCKED\"],\n\t\t\t[\"T4 duration 0\", \"12:00\", \"0\", false, \"INVALID_DURATION\"],\n\t\t\t[\"T5 duration 121\", \"12:00\", \"121\", false, \"INVALID_DURATION\"],\n\t\t\t[\"T6 past start\", \"08:30\", \"30\", false, \"PAST_START\"],\n\t\t\t[\"T7 adjacent interval\", \"11:00\", \"60\", false, \"AVAILABLE\"]\n\t\t];\n\t\tconst rows = cases.map(c => { const r = this.evaluate(\"09:00\", c[1], c[2], c[3]); return { test: c[0], expected: c[4], observed: r.reasonCode, pass: r.reasonCode === c[4] }; });\n\t\tconst unchanged = JSON.stringify(this.bookings) === before;\n\t\trows.push({ test: \"T8 bookings unchanged\", expected: \"unchanged\", observed: unchanged ? \"unchanged\" : \"changed\", pass: unchanged });\n\t\tstoreValue(\"tests\", rows);\n\t\treturn rows;\n\t}\n}\n",
+    "variables": [
+     {
+      "name": "bookings",
+      "value": "[{\n  id: \"b3\",\n  title: \"Lab Session A\",\n  start: \"10:00\",\n  end: \"11:00\"\n}, {\n  id: \"b4\",\n  title: \"Lab Session B\",\n  start: \"14:00\",\n  end: \"15:00\"\n}]"
+     },
+     {
+      "name": "messages",
+      "value": "{\n  INVALID_TIME: \"Enter a valid start time in HH:MM format (for example 12:00).\",\n  INVALID_DURATION: \"Enter a whole number of minutes greater than 0 and at most 120.\",\n  INVALID_RANGE: \"The booking would end after 24:00. Choose an earlier start or a shorter duration.\",\n  PAST_START: \"The start time must be later than the current time.\",\n  OVERLAP: \"Unavailable: this time overlaps an existing booking.\",\n  ROOM_BLOCKED: \"Unavailable: the room is blocked for maintenance.\",\n  AVAILABLE: \"Available: the room is free for the requested time.\"\n}"
+     }
+    ],
+    "userPermissions": []
+   },
+   "publishedCollection": {
+    "name": "Checker",
+    "pageId": "Page1",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "actions": [],
+    "archivedActions": [],
+    "body": "export default {\n\t// Fixed fictional bookings of the one room (same as the code-based solution: Boreal Lab)\n\tbookings: [\n\t\t{ id: \"b3\", title: \"Lab Session A\", start: \"10:00\", end: \"11:00\" },\n\t\t{ id: \"b4\", title: \"Lab Session B\", start: \"14:00\", end: \"15:00\" }\n\t],\n\tmessages: {\n\t\tINVALID_TIME: \"Enter a valid start time in HH:MM format (for example 12:00).\",\n\t\tINVALID_DURATION: \"Enter a whole number of minutes greater than 0 and at most 120.\",\n\t\tINVALID_RANGE: \"The booking would end after 24:00. Choose an earlier start or a shorter duration.\",\n\t\tPAST_START: \"The start time must be later than the current time.\",\n\t\tOVERLAP: \"Unavailable: this time overlaps an existing booking.\",\n\t\tROOM_BLOCKED: \"Unavailable: the room is blocked for maintenance.\",\n\t\tAVAILABLE: \"Available: the room is free for the requested time.\"\n\t},\n\ttoMin (t) {\n\t\tconst m = /^([01]?\\d|2[0-3]):([0-5]\\d)$/.exec(String(t || \"\").trim());\n\t\treturn m ? Number(m[1]) * 60 + Number(m[2]) : null;\n\t},\n\tresult (code, kind) {\n\t\treturn { available: code === \"AVAILABLE\", reasonCode: code, message: this.messages[code], kind: kind };\n\t},\n\t// Same order as the contract: validation first, then blocked, overlap, available\n\tevaluate (currentTime, startTime, durationText, roomBlocked) {\n\t\tconst current = this.toMin(currentTime || \"09:00\");\n\t\tconst start = this.toMin(startTime);\n\t\tif (start === null || current === null) return this.result(\"INVALID_TIME\", \"validation\");\n\t\tconst d = String(durationText ?? \"\").trim();\n\t\tconst duration = /^-?\\d+$/.test(d) ? Number(d) : null;\n\t\tif (duration === null || duration <= 0 || duration > 120) return this.result(\"INVALID_DURATION\", \"validation\");\n\t\tconst end = start + duration;\n\t\tif (end > 1440) return this.result(\"INVALID_RANGE\", \"validation\");\n\t\tif (start <= current) return this.result(\"PAST_START\", \"validation\");\n\t\tif (roomBlocked) return this.result(\"ROOM_BLOCKED\", \"decision\");\n\t\tconst overlap = this.bookings.find(b => start < this.toMin(b.end) && end > this.toMin(b.start));\n\t\tif (overlap) return this.result(\"OVERLAP\", \"decision\");\n\t\treturn this.result(\"AVAILABLE\", \"decision\");\n\t},\n\tcheck () {\n\t\tconst r = this.evaluate(CurrentTimeInput.text, StartTimeInput.text, DurationInput.text, BlockedSwitch.isSwitchedOn);\n\t\tstoreValue(\"result\", r);\n\t\treturn r;\n\t},\n\t// T1-T8 inside the platform (T8: bookings unchanged after all checks)\n\trunTests () {\n\t\tconst before = JSON.stringify(this.bookings);\n\t\tconst cases = [\n\t\t\t[\"T1 valid free interval\", \"12:00\", \"60\", false, \"AVAILABLE\"],\n\t\t\t[\"T2 overlap\", \"10:30\", \"60\", false, \"OVERLAP\"],\n\t\t\t[\"T3 blocked room\", \"12:00\", \"60\", true, \"ROOM_BLOCKED\"],\n\t\t\t[\"T4 duration 0\", \"12:00\", \"0\", false, \"INVALID_DURATION\"],\n\t\t\t[\"T5 duration 121\", \"12:00\", \"121\", false, \"INVALID_DURATION\"],\n\t\t\t[\"T6 past start\", \"08:30\", \"30\", false, \"PAST_START\"],\n\t\t\t[\"T7 adjacent interval\", \"11:00\", \"60\", false, \"AVAILABLE\"]\n\t\t];\n\t\tconst rows = cases.map(c => { const r = this.evaluate(\"09:00\", c[1], c[2], c[3]); return { test: c[0], expected: c[4], observed: r.reasonCode, pass: r.reasonCode === c[4] }; });\n\t\tconst unchanged = JSON.stringify(this.bookings) === before;\n\t\trows.push({ test: \"T8 bookings unchanged\", expected: \"unchanged\", observed: unchanged ? \"unchanged\" : \"changed\", pass: unchanged });\n\t\tstoreValue(\"tests\", rows);\n\t\treturn rows;\n\t}\n}\n",
+    "variables": [
+     {
+      "name": "bookings",
+      "value": "[{\n  id: \"b3\",\n  title: \"Lab Session A\",\n  start: \"10:00\",\n  end: \"11:00\"\n}, {\n  id: \"b4\",\n  title: \"Lab Session B\",\n  start: \"14:00\",\n  end: \"15:00\"\n}]"
+     },
+     {
+      "name": "messages",
+      "value": "{\n  INVALID_TIME: \"Enter a valid start time in HH:MM format (for example 12:00).\",\n  INVALID_DURATION: \"Enter a whole number of minutes greater than 0 and at most 120.\",\n  INVALID_RANGE: \"The booking would end after 24:00. Choose an earlier start or a shorter duration.\",\n  PAST_START: \"The start time must be later than the current time.\",\n  OVERLAP: \"Unavailable: this time overlaps an existing booking.\",\n  ROOM_BLOCKED: \"Unavailable: the room is blocked for maintenance.\",\n  AVAILABLE: \"Available: the room is free for the requested time.\"\n}"
+     }
+    ],
+    "userPermissions": []
+   },
+   "gitSyncId": "6b0812e5a11da8c85e01ac9d_02539096-506e-4e58-8e47-ce9e01d33f63",
+   "id": "Page1_Checker",
+   "deleted": false
+  }
+ ],
+ "editModeTheme": {
+  "name": "Default-New",
+  "displayName": "Modern",
+  "isSystemTheme": true,
+  "deleted": false
+ },
+ "publishedTheme": {
+  "name": "Default-New",
+  "displayName": "Modern",
+  "isSystemTheme": true,
+  "deleted": false
+ }
+}

@@ -1,0 +1,73 @@
+# Task 1 baseline — final code-based checker from Assignment #05 (commit fcd1b12, tag baseline), 2026-11-26 16:05
+$ node -v && npm -v
+v25.6.0
+11.8.0
+
+$ npx vitest run
+
+ RUN  v2.1.9 <repo>
+
+ ✓ src/availability.test.ts (27 tests) 4ms
+ ✓ src/explain/explain.test.ts (39 tests) 91ms
+
+ Test Files  2 passed (2)
+      Tests  66 passed (66)
+   Start at  16:05:51
+   Duration  430ms (transform 87ms, setup 0ms, collect 120ms, tests 95ms, environment 0ms, prepare 113ms)
+exit code: 0
+
+$ npm run typecheck
+
+> vite-react-typescript-starter@0.0.0 typecheck
+> tsc --noEmit -p tsconfig.app.json
+exit code: 0
+
+$ npm run lint
+
+> vite-react-typescript-starter@0.0.0 lint
+> eslint .
+exit code: 0
+
+$ npm run build
+
+> vite-react-typescript-starter@0.0.0 build
+> vite build
+
+vite v5.4.8 building for production...
+transforming...
+Browserslist: caniuse-lite is outdated. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+✓ 1579 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.71 kB │ gzip:  0.39 kB
+dist/assets/index-CMZCJgLj.css   13.68 kB │ gzip:  3.42 kB
+dist/assets/index-BnsTzZdy.js   167.66 kB │ gzip: 53.34 kB
+✓ built in 1.10s
+exit code: 0
+
+$ npm audit --omit=dev
+found 0 vulnerabilities
+exit code: 0
+
+$ cat src/sampleData.ts   # booking data (fictional)
+import { Booking, Room } from "@/types";
+
+export const SAMPLE_ROOMS: Room[] = [
+  { id: "r1", name: "Aurora Hall", building: "North Wing", capacity: 40, blocked: false },
+  { id: "r2", name: "Boreal Lab", building: "North Wing", capacity: 24, blocked: false },
+  { id: "r3", name: "Cedar Suite", building: "South Wing", capacity: 12, blocked: true },
+  { id: "r4", name: "Delta Studio", building: "South Wing", capacity: 30, blocked: false },
+  { id: "r5", name: "Echo Commons", building: "East Quad", capacity: 60, blocked: false },
+];
+
+export const SAMPLE_BOOKINGS: Booking[] = [
+  { id: "b1", roomId: "r1", start: 540, end: 600, title: "Intro Lecture" },        // 09:00-10:00
+  { id: "b2", roomId: "r1", start: 720, end: 780, title: "Faculty Meeting" },      // 12:00-13:00
+  { id: "b3", roomId: "r2", start: 600, end: 660, title: "Lab Session A" },         // 10:00-11:00
+  { id: "b4", roomId: "r2", start: 840, end: 900, title: "Lab Session B" },         // 14:00-15:00
+  { id: "b5", roomId: "r4", start: 480, end: 540, title: "Design Workshop" },       // 08:00-09:00
+  { id: "b6", roomId: "r4", start: 960, end: 1020, title: "Film Screening" },       // 16:00-17:00
+  { id: "b7", roomId: "r5", start: 660, end: 720, title: "Open Seminar" },          // 11:00-12:00
+];
